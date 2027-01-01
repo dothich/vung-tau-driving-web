@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Thử Google 3D · THPT Nguyễn Huệ</title>
+  <script type="module" crossorigin src="./assets/google3d-wyN6pyRn.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="stylesheet" crossorigin href="./assets/google3d-UlLfrRIR.css">
+</head>
+<body>
+  <main>
+    <div id="world" tabindex="0" aria-label="Cảnh thử Google 3D trước Trường THPT Nguyễn Huệ"></div>
+    <header class="card heading">
+      <p class="kicker">Bùi Thiện Ngộ · Vũng Tàu</p>
+      <h1>Mặt tiền Nguyễn Huệ</h1>
+      <a href="./drive.html">Về bản 8 km</a>
+    </header>
+    <section class="card setup" id="setup">
+      <h2>Thử Google Photorealistic 3D Tiles</h2>
+      <p>Kiểm tra cảnh quanh cổng trường ở tầm mắt người lái. Mỗi lần kết nối có thể phát sinh phí Google Maps Platform.</p>
+      <form id="start" autocomplete="off">
+        <label for="api-key">Khóa Map Tiles API</label>
+        <input id="api-key" type="password" required autocomplete="off" spellcheck="false" maxlength="256">
+        <button type="submit">Bắt đầu phiên thử</button>
+      </form>
+      <p class="small">Trang chỉ giữ khóa trong phiên hiện tại. <a href="https://developers.google.com/maps/documentation/tile/get-api-key">Cách tạo và giới hạn khóa</a></p>
+    </section>
+    <div class="card toolbar" id="toolbar" hidden>
+      <button id="measure" type="button" disabled>Đo FPS · 8 giây</button>
+      <button id="reset-view" type="button">Về cổng trường</button>
+      <button id="stop" type="button">Ngắt tải Google</button>
+    </div>
+    <div class="card report" id="report" hidden aria-live="polite">
+      <strong id="metrics">Chờ dữ liệu 3D</strong>
+      <span id="tiles">Chưa có ô hiển thị</span>
+    </div>
+    <p class="card controls" id="controls" hidden><kbd>W</kbd> <kbd>S</kbd> Tiến/lùi · Kéo chuột để nhìn · <kbd>Q</kbd> <kbd>E</kbd> Hạ/nâng</p>
+    <p id="status" role="status" class="card status" hidden></p>
+  </main>
+</body>
+</html>
