@@ -6,12 +6,12 @@
     <link rel="icon" href="data:," />
     <title>Vũng Tàu · Lái xe</title>
     <script type="module" crossorigin src="./assets/modulepreload-polyfill-BnyTyFZV.js"></script>
-    <script type="module" crossorigin src="./assets/three.core-BFi6x9F3.js"></script>
-    <script type="module" crossorigin src="./assets/scene-BPYBP8Nn.js"></script>
+    <script type="module" crossorigin src="./assets/BufferGeometryUtils-CGtakZoE.js"></script>
+    <script type="module" crossorigin src="./assets/scene-DX80J_6C.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/scene-BziwAFGp.css">
     <link rel="stylesheet" crossorigin href="./assets/driving-CVfkPuwm.css">
   </head>
-  <body data-mode="driving" data-graphics="frontage">
+  <body data-mode="driving" data-graphics="frontage" data-refined="true">
     <main class="viewport" id="view" aria-label="Lái xe trong Vũng Tàu">
       <header class="panel heading drive-heading">
         <p>Bán kính <span id="area-size">8 km</span></p>
@@ -26,6 +26,7 @@
         <button id="switch-vehicle" data-drive-control type="button" disabled>Đổi xe <kbd>V</kbd></button>
         <button id="change-camera" data-drive-control type="button" disabled>Góc nhìn <kbd>C</kbd></button>
         <button id="recover-vehicle" data-drive-control type="button" disabled>Về đường <kbd>R</kbd></button>
+        <button id="inspect-gate" data-drive-control type="button" disabled>Xem cổng trường</button>
         <button id="reset" type="button" disabled>Về trường</button>
       </div>
       <div class="panel street" aria-label="Đường đang đi">
@@ -63,5 +64,7 @@
     </main>
   </body>
 </html>
+
+
 
 
