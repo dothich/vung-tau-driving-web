@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vũng Tàu · Bản đồ đối chiếu</title>
+    <script type="module" crossorigin src="./assets/map2d-sW7uTNUZ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+    <link rel="stylesheet" crossorigin href="./assets/map2d-CtgjG8ES.css">
+  </head>
+  <body>
+    <main class="layout">
+      <aside class="panel">
+        <header>
+          <p class="eyebrow">Giai đoạn 1 · Bản đồ 2D</p>
+          <h1>Vũng Tàu</h1>
+          <p>Trường THPT Nguyễn Huệ<br />443 Bùi Thiện Ngộ, phường Rạch Dừa</p>
+        </header>
+        <nav aria-label="Chế độ thử"><a href="./drive.html">Lái thử</a> · <a href="./3d.html">Camera bay 3D</a></nav>
+        <section class="scope">
+          <strong id="radius">Bán kính 1 km</strong>
+          <span>10°23′45.4″N · 107°06′59.0″E</span>
+        </section>
+        <section>
+          <h2>Lớp bản đồ</h2>
+          <div id="layers"></div>
+        </section>
+        <section class="inspect">
+          <h2>Đối chiếu dữ liệu</h2>
+          <div id="details" aria-live="polite">Chọn một đối tượng trên bản đồ để xem dữ liệu nguồn.</div>
+        </section>
+        <footer>
+          <p id="sources" aria-live="polite">Đang tải dữ liệu cục bộ…</p>
+          <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>, <a href="https://overturemaps.org/">Overture Maps Foundation</a></p>
+        </footer>
+      </aside>
+      <section class="map-area" aria-label="Bản đồ khu vực quanh trường">
+        <div id="map" tabindex="0" aria-label="Bản đồ tương tác. Dùng phím mũi tên để di chuyển và phím cộng, trừ để thu phóng."></div>
+        <div class="map-tools">
+          <span class="north" aria-label="Phía bắc ở trên">↑ B</span>
+          <button id="home" type="button">Về tâm bản đồ</button>
+        </div>
+        <p id="status" role="status">Đang đọc bản đồ…</p>
+      </section>
+    </main>
+  </body>
+</html>
+
+
