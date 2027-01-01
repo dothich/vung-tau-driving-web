@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Vũng Tàu · Lái xe</title>
+    <script type="module" crossorigin src="./assets/modulepreload-polyfill-BnyTyFZV.js"></script>
+    <script type="module" crossorigin src="./assets/three.core-BFi6x9F3.js"></script>
+    <script type="module" crossorigin src="./assets/scene-BPYBP8Nn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/scene-BziwAFGp.css">
+    <link rel="stylesheet" crossorigin href="./assets/driving-CVfkPuwm.css">
+  </head>
+  <body data-mode="driving" data-graphics="frontage">
+    <main class="viewport" id="view" aria-label="Lái xe trong Vũng Tàu">
+      <header class="panel heading drive-heading">
+        <p>Bán kính <span id="area-size">8 km</span></p>
+        <h1>Đoạn mẫu Nguyễn Huệ</h1>
+        <nav aria-label="Chế độ bản đồ">
+          <a href="./3d.html" id="flight-link">Bay tự do</a>
+          <a href="./map.html">Bản đồ 2D</a>
+          <a href="./drive.html">Bản chính thức 8 km</a>
+        </nav>
+      </header>
+      <div class="drive-tools toolbar" aria-label="Điều khiển lái xe">
+        <button id="switch-vehicle" data-drive-control type="button" disabled>Đổi xe <kbd>V</kbd></button>
+        <button id="change-camera" data-drive-control type="button" disabled>Góc nhìn <kbd>C</kbd></button>
+        <button id="recover-vehicle" data-drive-control type="button" disabled>Về đường <kbd>R</kbd></button>
+        <button id="reset" type="button" disabled>Về trường</button>
+      </div>
+      <div class="panel street" aria-label="Đường đang đi">
+        <span>Đường đang đi</span>
+        <strong id="road-name" aria-live="polite">Bùi Thiện Ngộ</strong>
+      </div>
+      <span id="school" class="school" hidden>THPT Nguyễn Huệ</span>
+      <p id="notice" class="panel notice" role="status">Đang tải bản đồ và vật lý Rapier…</p>
+      <button id="retry" class="retry" type="button" hidden>Thử tải lại</button>
+      <p id="drive-message" class="panel driving-message" role="status" hidden></p>
+      <aside class="panel drive-hud" aria-label="Đồng hồ tốc độ và loại xe">
+        <div id="speed-dial" class="speed-dial" role="img" aria-label="Tốc độ 0 km/h">
+          <strong id="speed">0</strong><span>km/h</span>
+        </div>
+        <div class="drive-info">
+          <strong id="vehicle">Kawasaki Ninja 650</strong>
+          <span id="speed-max">Tối đa 199 km/h</span>
+          <span id="camera-mode">Sau xe</span>
+        </div>
+      </aside>
+      <aside class="panel controls drive-keys" aria-label="Phím lái xe">
+        <p><kbd>W A S D</kbd> hoặc <kbd>↑ ← ↓ →</kbd> Lái xe</p>
+        <p><kbd>Space</kbd> Phanh · <kbd>V</kbd> Đổi xe · <kbd>C</kbd> Góc nhìn · <kbd>R</kbd> Về đường</p>
+      </aside>
+      <figure class="panel minimap-frame">
+        <canvas id="minimap" aria-label="Bản đồ thu nhỏ, phía bắc ở trên" role="img"></canvas>
+        <figcaption class="map-north" aria-label="Hướng Bắc">↑ B</figcaption>
+        <span class="map-scale">100 m</span>
+      </figure>
+      <footer class="panel credits">
+        <p id="stats" aria-label="Hiệu năng và số ô bản đồ"></p>
+        <p id="source-date"></p>
+        <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>, <a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation</a> · <a href="./DATA-SOURCES.md">ODbL</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
+
+
