@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Vũng Tàu · Bản đồ 3D</title>
+    <script type="module" crossorigin src="./assets/map3d-D2P3aqSf.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+    <link rel="stylesheet" crossorigin href="./assets/map3d-BziwAFGp.css">
+  </head>
+  <body>
+    <main class="viewport" id="view" aria-label="Bản đồ 3D Vũng Tàu">
+      <header class="panel heading">
+        <p>Bản thử · Bán kính 1 km</p>
+        <h1>Vũng Tàu</h1>
+        <a href="./index.html">Xem bản đồ 2D</a>
+      </header>
+      <div class="toolbar">
+        <button id="reset" type="button" disabled>Về góc nhìn đầu</button>
+      </div>
+      <span id="school" class="school" hidden>THPT Nguyễn Huệ</span>
+      <p id="notice" class="panel notice" role="status">Đang tải bản đồ 3D…</p>
+      <button id="retry" class="retry" type="button" hidden>Thử tải lại</button>
+      <aside class="panel controls" aria-label="Điều khiển camera">
+        <strong>Camera bay tự do</strong>
+        <p><kbd>W A S D</kbd> hoặc <kbd>↑ ← ↓ →</kbd> Di chuyển</p>
+        <p><kbd>Q</kbd> / <kbd>E</kbd> Hạ / nâng · <kbd>Shift</kbd> Bay nhanh</p>
+        <p>Kéo chuột trái để nhìn quanh</p>
+      </aside>
+      <footer class="panel credits">
+        <p id="stats" aria-label="Hiệu năng và số ô bản đồ"></p>
+        <p id="source-date"></p>
+        <p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>, <a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
